@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="level.css">
+</head>
+<body>
+    <div class="setting">
+        <h1>🎮SELECT LEVELS</h1>
+        <div class="levels">
+
+            <button onclick="startLevel(1)" class="ab"> LEVEL 1</button>
+            <button onclick="startLevel(2)" class="ab">LEVEL 2</button>
+            <button onclick="startLevel(3)" class="ab">LEVEL 3</button>
+            <button onclick="startLevel(4)" class="ab">LEVEL 4</button>
+             <button onclick="startLevel(5)" class="ab">LEVEL 5</button>
+            <button onclick="startLevel(6)" class="ab">LEVEL 6</button>
+            <button onclick="startLevel(7)" class="ab">LEVEL 7</button>
+            <button onclick="startLevel(8)" class="ab">LEVEL 8</button>
+            <button onclick="startLevel(9)" class="ab">LEVEL 9</button>
+            <button onclick="startLevel(10)" class="ab">LEVEL 10</button>
+          
+        </div>
+    </div>
+     <div class="container">
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+  <div class="con"></div>
+</div>
+    <script>
+function startLevel(level){
+    localStorage.setItem("level", level);
+    window.location.href = "quiz.html";
+}
+
+
+
+</script>
+</body>
+</html>

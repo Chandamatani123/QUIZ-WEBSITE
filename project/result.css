@@ -1,0 +1,99 @@
+.container{
+  position:fixed;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  pointer-events:none;
+  overflow:hidden;
+}
+
+.con{
+  position:absolute;
+  width:10px;
+  height:10px;
+  background:red;
+  top:-10px;
+  animation: fall 3s linear infinite;
+}
+
+
+.con:nth-child(1){ left:10%; background:#ff0; animation-delay:0s; }
+.con:nth-child(2){ left:20%; background:#0ff; animation-delay:0.5s; }
+.con:nth-child(3){ left:30%; background:#f0f; animation-delay:1s; }
+.con:nth-child(4){ left:40%; background:#ff5722; animation-delay:1.5s; }
+.con:nth-child(5){ left:50%; background:#4caf50; animation-delay:2s; }
+.con:nth-child(6){ left:60%; background:#2196f3; animation-delay:0.3s; }
+.con:nth-child(7){ left:70%; background:#ffc107; animation-delay:0.8s; }
+.con:nth-child(8){ left:80%; background:#e91e63; animation-delay:1.2s; }
+.con:nth-child(9){ left:90%; background:#9c27b0; animation-delay:1.7s; }
+.con:nth-child(10){ left:95%; background:#00bcd4; animation-delay:2.2s; }
+
+@keyframes fall{
+  0%{
+    transform: translateY(0) rotate(0deg);
+    opacity:1;
+  }
+  100%{
+    transform: translateY(100vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  font-family:Arial;
+}
+
+.result-card{
+  background:white;
+  padding:40px;
+  width:350px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 15px 30px rgba(0,0,0,0.3);
+}
+
+.result-card h1{
+  margin-bottom:20px;
+}
+
+.score-box{
+  background:#f5f7ff;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:20px;
+  font-size:20px;
+  font-weight:bold;
+}
+
+.stars{
+  font-size:22px;
+  margin-bottom:20px;
+  color:#ff9800;
+}
+
+.buttons button{
+  display:block;
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  background:#667eea;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.buttons button:hover{
+  background:#4b5bdc;
+  transform:scale(1.05);
+}
+
